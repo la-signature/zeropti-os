@@ -858,7 +858,6 @@ iso-home-title = Windows installation media
 iso-home-description = Create a Windows installation file (ISO) that includes Zeropti OS, then use it to reinstall Windows on this PC or another one.
 iso-open = Create a Zeropti OS ISO
 iso-title = Create a Zeropti OS ISO
-iso-beta = Beta
 iso-beta-description = Try the ISO in a virtual machine before using it on a PC. Back up your files before installing Windows.
 # "Relaunch as administrator" is common-restart-as-administrator.
 iso-admin-description = Zeropti OS needs administrator permission to read your Windows ISO and create the new one. Choose Relaunch as administrator, then choose Yes when Windows asks.

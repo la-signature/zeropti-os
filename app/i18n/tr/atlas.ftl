@@ -714,7 +714,6 @@ iso-home-title = Windows yükleme medyası
 iso-home-description = Zeropti OS içeren bir Windows kurulum dosyası (ISO) oluşturun, ardından bu dosyayla Windows'u bu bilgisayara veya başka bir bilgisayara yeniden yükleyin.
 iso-open = Zeropti OS ISO'su oluştur
 iso-title = Zeropti OS ISO'su oluştur
-iso-beta = Beta
 iso-beta-description = ISO'yu bir bilgisayarda kullanmadan önce sanal makinede deneyin. Windows'u yüklemeden önce dosyalarınızı yedekleyin.
 iso-admin-description = Zeropti OS'in Windows ISO'nuzu okuyup yenisini oluşturabilmesi için yönetici izni gerekiyor. Yönetici olarak yeniden aç'ı seçin, ardından Windows sorduğunda Evet'i seçin.
 iso-files-description = Zeropti OS, Windows'u yeniden yükleyebilmeniz için bir Windows 11 ISO'sunun Zeropti OS eklenmiş bir kopyasını oluşturur. Microsoft'tan indirilmiş bir Windows 11 ISO'su seçin, en son Zeropti OS paketini indirin veya elinizdeki bir paketi (.apbx) seçin, ardından yeni ISO'nun kaydedileceği yeri seçin.

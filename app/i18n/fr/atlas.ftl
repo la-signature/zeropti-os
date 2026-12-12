@@ -700,7 +700,6 @@ iso-home-title = Support d’installation de Windows
 iso-home-description = Créez un fichier d’installation de Windows (ISO) qui inclut Zeropti OS, puis utilisez-le pour réinstaller Windows sur ce PC ou sur un autre.
 iso-open = Créer une ISO avec Zeropti OS
 iso-title = Créer une ISO avec Zeropti OS
-iso-beta = Bêta
 iso-beta-description = Testez l’ISO dans une machine virtuelle avant de l’utiliser sur un PC. Sauvegardez vos fichiers avant d’installer Windows.
 iso-admin-description = Zeropti OS a besoin d’une autorisation d’administrateur pour lire votre ISO Windows et en créer une nouvelle. Choisissez Relancer en tant qu’administrateur, puis Oui lorsque Windows le demande.
 iso-files-description = Zeropti OS crée une copie d’une ISO Windows 11 en y ajoutant Zeropti OS, pour réinstaller Windows. Choisissez une ISO Windows 11 téléchargée auprès de Microsoft, téléchargez le dernier package Zeropti OS ou choisissez-en un que vous avez déjà (.apbx), puis choisissez où enregistrer la nouvelle ISO.

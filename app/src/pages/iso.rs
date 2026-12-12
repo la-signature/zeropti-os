@@ -1792,7 +1792,7 @@ impl Render for IsoPage {
         self.diagnostics.settle(&self.model, window, cx);
         page_frame(
             "iso-page",
-            Some(PageTitle { text: t!("iso-title").into(), badge: Some(t!("iso-beta").into()), back: None }),
+            Some(PageTitle { text: t!("iso-title").into(), badge: None, back: None }),
             None,
             Some(&self.model),
             (&self.scroll, &self.scrollbar),

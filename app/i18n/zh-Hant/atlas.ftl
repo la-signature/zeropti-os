@@ -676,7 +676,6 @@ iso-home-title = Windows 安裝媒體
 iso-home-description = 建立包含 Zeropti OS 的 Windows 安裝檔（ISO），然後用它在這台電腦或其他電腦上重新安裝 Windows。
 iso-open = 建立 Zeropti OS ISO
 iso-title = 建立 Zeropti OS ISO
-iso-beta = 測試版
 iso-beta-description = 在電腦上使用前，請先在虛擬機器中測試 ISO。安裝 Windows 前，請備份檔案。
 iso-admin-description = Zeropti OS 需要系統管理員權限，才能讀取您的 Windows ISO 並建立新的 ISO。請選擇「以系統管理員身分重新開啟 Zeropti OS」，然後在 Windows 詢問時選擇「是」。
 iso-files-description = Zeropti OS 會複製一份 Windows 11 ISO 並加入 Zeropti OS，用來重新安裝 Windows。請選擇從 Microsoft 下載的 Windows 11 ISO，下載最新的 Zeropti OS 套件或選擇您已有的套件（.apbx），然後選擇新 ISO 的儲存位置。

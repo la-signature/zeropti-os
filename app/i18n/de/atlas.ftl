@@ -710,7 +710,6 @@ iso-home-title = Windows-Installationsmedium
 iso-home-description = Erstellen Sie eine Windows-Installationsdatei (ISO) mit Zeropti OS und installieren Sie damit Windows auf diesem oder einem anderen PC neu.
 iso-open = Zeropti-OS-ISO erstellen
 iso-title = Zeropti-OS-ISO erstellen
-iso-beta = Beta
 iso-beta-description = Testen Sie die ISO in einer virtuellen Maschine, bevor Sie sie auf einem PC verwenden. Sichern Sie Ihre Dateien, bevor Sie Windows installieren.
 iso-admin-description = Zeropti OS benötigt Administratorrechte, um Ihre Windows-ISO zu lesen und die neue zu erstellen. Wählen Sie „Als Administrator ausführen“ und dann „Ja“, wenn Windows nachfragt.
 iso-files-description = Zeropti OS erstellt eine Kopie einer Windows-11-ISO und fügt Zeropti OS hinzu, sodass Sie Windows damit neu installieren können. Wählen Sie eine von Microsoft heruntergeladene Windows-11-ISO, laden Sie das neueste Zeropti-OS-Paket herunter oder wählen Sie ein vorhandenes (.apbx), und legen Sie dann fest, wo die neue ISO gespeichert wird.

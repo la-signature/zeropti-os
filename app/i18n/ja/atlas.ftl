@@ -688,7 +688,6 @@ iso-home-title = Windows インストール メディア
 iso-home-description = Zeropti OS を含む Windows のインストール ファイル (ISO) を作成して、この PC や別の PC での Windows の再インストールに使用できます。
 iso-open = Zeropti OS ISO を作成
 iso-title = Zeropti OS ISO を作成
-iso-beta = ベータ
 iso-beta-description = PC で使用する前に、仮想マシンで ISO をテストしてください。Windows のインストール前にファイルをバックアップしてください。
 iso-admin-description = Windows ISO を読み取って新しい ISO を作成するには、Zeropti OS に管理者権限が必要です。「管理者として再実行」を選び、Windows で確認が表示されたら「はい」を選んでください。
 iso-files-description = Zeropti OS は、Windows の再インストールに使えるよう、Zeropti OS を追加した Windows 11 ISO のコピーを作成します。Microsoft からダウンロードした Windows 11 ISO を選び、最新の Zeropti OS パッケージをダウンロードするかお持ちのパッケージ (.apbx) を選んでから、新しい ISO の保存先を選んでください。

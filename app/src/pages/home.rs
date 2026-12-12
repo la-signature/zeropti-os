@@ -8,7 +8,7 @@ use gpui::{
 
 use super::stepper::step_marker;
 use super::{
-    StepStatus, badge, card_body, card_header, detail_row, detail_text, focusable_heading, heading, on_model,
+    StepStatus, card_body, card_header, detail_row, detail_text, focusable_heading, heading, on_model,
     options_value, page_frame, recorded_options,
 };
 use crate::i18n::{describe, fmt};
@@ -636,18 +636,9 @@ impl HomePage {
                                     .flex()
                                     .flex_col()
                                     .gap(px(2.))
-                                    .child(
-                                        div()
-                                            .flex()
-                                            .flex_wrap()
-                                            .items_center()
-                                            .gap(px(8.))
-                                            .child(
-                                                heading("iso-home-title", 2, t!("iso-home-title"), cx)
-                                                    .type_body(),
-                                            )
-                                            .child(badge("home-iso-beta", t!("iso-beta"), cx)),
-                                    )
+                                    .child(div().flex().flex_wrap().items_center().gap(px(8.)).child(
+                                        heading("iso-home-title", 2, t!("iso-home-title"), cx).type_body(),
+                                    ))
                                     .child(div().type_caption().text_color(theme.text_secondary).child(
                                         detail_text("iso-home-description", t!("iso-home-description")),
                                     )),

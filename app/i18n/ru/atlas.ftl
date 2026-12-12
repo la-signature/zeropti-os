@@ -727,7 +727,6 @@ iso-home-title = Установочный носитель Windows
 iso-home-description = Создайте установочный файл Windows (ISO) с Zeropti OS, а затем переустановите с его помощью Windows на этом или другом ПК.
 iso-open = Создать ISO с Zeropti OS
 iso-title = Создать ISO с Zeropti OS
-iso-beta = Бета
 iso-beta-description = Проверьте ISO-образ в виртуальной машине, прежде чем использовать его на ПК. Перед установкой Windows сделайте резервную копию файлов.
 iso-admin-description = Чтобы прочитать ваш ISO-образ Windows и создать новый, Zeropti OS нужны права администратора. Нажмите «Перезапустить от имени администратора», затем нажмите «Да», когда Windows запросит разрешение.
 iso-files-description = Zeropti OS создаёт копию ISO-образа Windows 11 с добавленным Zeropti OS для переустановки Windows. Выберите ISO-образ Windows 11, скачанный с сайта Microsoft, скачайте последний пакет Zeropti OS или выберите уже имеющийся (.apbx), затем укажите, где сохранить новый ISO-образ.

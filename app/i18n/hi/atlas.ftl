@@ -712,7 +712,6 @@ iso-home-title = Windows इंस्टॉलेशन मीडिया
 iso-home-description = Zeropti OS वाली Windows इंस्टॉलेशन फ़ाइल (ISO) बनाएँ, फिर उससे इस PC या किसी दूसरे PC पर Windows दोबारा इंस्टॉल करें।
 iso-open = Zeropti OS ISO बनाएँ
 iso-title = Zeropti OS ISO बनाएँ
-iso-beta = बीटा
 iso-beta-description = PC पर इस्तेमाल करने से पहले ISO को वर्चुअल मशीन में जाँचें। Windows इंस्टॉल करने से पहले अपनी फ़ाइलों का बैकअप लें।
 iso-admin-description = आपका Windows ISO पढ़ने और नया ISO बनाने के लिए Zeropti OS को व्यवस्थापक की अनुमति चाहिए। “व्यवस्थापक के रूप में दोबारा खोलें” चुनें, फिर जब Windows पूछे, तो “हाँ” चुनें।
 iso-files-description = Zeropti OS, Windows 11 ISO की एक कॉपी बनाकर उसमें Zeropti OS जोड़ता है, ताकि आप Windows दोबारा इंस्टॉल कर सकें। Microsoft से डाउनलोड किया गया Windows 11 ISO चुनें, नवीनतम Zeropti OS पैकेज डाउनलोड करें या पहले से मौजूद पैकेज (.apbx) चुनें, फिर चुनें कि नया ISO कहाँ सहेजना है।

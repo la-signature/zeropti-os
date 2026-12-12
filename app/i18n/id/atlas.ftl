@@ -691,7 +691,6 @@ iso-home-title = Media instalasi Windows
 iso-home-description = Buat file instalasi Windows (ISO) yang menyertakan Zeropti OS, lalu gunakan untuk menginstal ulang Windows di PC ini atau PC lain.
 iso-open = Buat ISO Zeropti OS
 iso-title = Buat ISO Zeropti OS
-iso-beta = Beta
 iso-beta-description = Uji ISO di mesin virtual sebelum menggunakannya di PC. Cadangkan file Anda sebelum menginstal Windows.
 iso-admin-description = Zeropti OS memerlukan izin administrator untuk membaca ISO Windows Anda dan membuat ISO baru. Pilih Jalankan ulang sebagai administrator, lalu pilih Ya saat Windows meminta izin.
 iso-files-description = Zeropti OS membuat salinan ISO Windows 11 yang sudah berisi Zeropti OS, untuk menginstal ulang Windows. Pilih ISO Windows 11 yang diunduh dari Microsoft, unduh paket Zeropti OS terbaru atau pilih paket yang sudah Anda miliki (.apbx), lalu pilih lokasi untuk menyimpan ISO baru.
