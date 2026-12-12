@@ -150,7 +150,7 @@ Describe 'Atlas.InstallState lifecycle' {
             Start-AtlasInstallState -StatePath $path -TargetVersion '0.6.0' `
                 -Mode Reapply -CaptureNonce 'other'
         } | Should -Throw -ExpectedMessage ("An unfinished Atlas Fresh installation of 0.6.0 is waiting to finish, so a Reapply installation can't start. " +
-            'Finish it first: in Atlas Manager, choose Finish installing Atlas 0.6.0, or run Install-Atlas.ps1 again with the options it started with.')
+            'Finish it first: in Zeropti Manager, choose Finish installing Atlas 0.6.0, or run Install-Atlas.ps1 again with the options it started with.')
 
         {
             Start-AtlasInstallState -StatePath $path -TargetVersion '0.6.0' `

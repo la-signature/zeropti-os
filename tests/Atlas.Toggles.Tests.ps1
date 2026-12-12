@@ -1306,7 +1306,7 @@ Describe 'Invoke-AtlasToggle' {
             Get-Marker 'user' | Should -Be 'UserOnlyToggle:On'
             InModuleScope Atlas.Toggles { Get-AtlasRunOutcome } | Should -BeExactly 'Partial'
             Should -Invoke Write-AtlasPartial -ModuleName Atlas.Toggles -Times 1 -Exactly -ParameterFilter {
-                "$Text" -like "*didn't save this choice*an Atlas update can change it back*"
+                "$Text" -like "*didn't save this choice*a Zeropti OS update can change it back*"
             }
             Should -Invoke Write-AtlasLog -ModuleName Atlas.Toggles -Times 1 -Exactly -ParameterFilter {
                 $Level -ceq 'Warning' -and $Message -ceq 'prompt cancelled'
