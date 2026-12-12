@@ -937,7 +937,7 @@ iso-cancelled = ISO creation cancelled
 iso-cancelled-description = Your original ISO is unchanged. If any temporary files were left behind, choose Open log folder to see where they are.
 iso-complete = Your ISO is ready
 # "Create installation USB" is usb-title, the button below it.
-iso-complete-description = ISO creation is in beta, so test the ISO in a virtual machine first. Then choose Create installation USB, and back up your files before you reinstall Windows.
+iso-complete-description = Your Zeropti OS ISO is ready. Choose Create installation USB to copy it to a USB drive. Remember to back up your files before you reinstall Windows.
 iso-open-folder = Show in folder
 iso-failed = Couldn't finish creating the ISO
 # "Create ISO" is iso-create; "Contact support" is report-title.
