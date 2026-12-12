@@ -478,7 +478,7 @@ Elevation: Admin
 
 | State | Value | Launcher | Reboot | Work |
 | --- | --- | --- | --- | --- |
-| Disable | 0 | `4. Interface Tweaks\Visual Effects (Animations)\Atlas Visual Effects (default).cmd` | SignOut | registry 11 |
+| Disable | 0 | `4. Interface Tweaks\Visual Effects (Animations)\Zeropti OS Visual Effects (default).cmd` | SignOut | registry 11 |
 | Enable | 1 | `4. Interface Tweaks\Visual Effects (Animations)\Default Windows Visual Effects.cmd` | SignOut | registry 11 |
 
 ### AppIconThumbnail
@@ -969,7 +969,7 @@ Elevation: Admin
 
 | State | Value | Launcher | Reboot | Work |
 | --- | --- | --- | --- | --- |
-| Run |  | `9. Troubleshooting\Check Atlas Health.cmd` | None | machineAction `Show-AtlasHealthReport` |
+| Run |  | `9. Troubleshooting\Check Zeropti OS Health.cmd` | None | machineAction `Show-AtlasHealthReport` |
 
 ### DefaultAtlasNetwork (no state record)
 
@@ -979,7 +979,7 @@ Elevation: Admin
 
 | State | Value | Launcher | Reboot | Work |
 | --- | --- | --- | --- | --- |
-| Enable | 1 | `9. Troubleshooting\Network\Reset Network to Atlas Default.cmd` | Recommend | machineAction `Set-AtlasNetworkDefaultState` |
+| Enable | 1 | `9. Troubleshooting\Network\Reset Network to Zeropti OS Default.cmd` | Recommend | machineAction `Set-AtlasNetworkDefaultState` |
 | Disable | 0 | `9. Troubleshooting\Network\Reset Network to Windows Default.cmd` | Recommend | machineAction `Set-AtlasNetworkDefaultState` |
 
 ### FixErrors2502and2503 (no state record)

@@ -1558,10 +1558,10 @@ function Assert-AtlasWindowsTransitionAllowsAme([int]$WindowsBuild, [string]$Roo
     $open = Test-AtlasWindowsTransitionOpen $Root
     if ($null -eq $open) { return }
     if (-not $open.Readable) {
-        throw "Atlas Manager's record of the Windows Update settings it changed can't be read: $($open.Error) Open Atlas Manager to continue."
+        throw "Zeropti Manager's record of the Windows Update settings it changed can't be read: $($open.Error) Open Zeropti Manager to continue."
     }
     if ($open.Kind -eq 'transition' -and ($WindowsBuild -ne $open.TargetBuild -or $open.Rebuild -ne 'in-place')) {
-        throw 'Atlas Manager is moving this PC to a newer Windows release. Finish the move in Atlas Manager, which then installs Atlas.'
+        throw 'Zeropti Manager is moving this PC to a newer Windows release. Finish the move in Zeropti Manager, which then installs Atlas.'
     }
 }
 
@@ -1571,6 +1571,6 @@ function Assert-AtlasWindowsTransitionAllowsAme([int]$WindowsBuild, [string]$Roo
 function Assert-AtlasToggleAllowedDuringTransition([string]$Name, [string]$Root = (Get-AtlasWindowsTransitionRoot)) {
     if (@('ToggleWindowsUpdates', 'PauseUpdates') -notcontains $Name) { return }
     if ($null -ne (Test-AtlasWindowsTransitionOpen $Root)) {
-        throw 'Atlas Manager is updating Windows and has turned Windows Update on for now. Finish or stop that update in Atlas Manager, then change this setting.'
+        throw 'Zeropti Manager is updating Windows and has turned Windows Update on for now. Finish or stop that update in Zeropti Manager, then change this setting.'
     }
 }

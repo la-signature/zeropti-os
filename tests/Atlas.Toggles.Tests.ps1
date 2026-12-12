@@ -1715,7 +1715,7 @@ Describe 'Toggle elevation relaunch' {
 
     It 'reports a declined prompt as cancelled and says whether the user work already ran (<Case>)' -ForEach @(
         @{ Case = 'nothing applied yet'; Applied = $false; Expected = "*prompt for 'MyToggle' was cancelled, so nothing was changed." }
-        @{ Case = 'user work applied'; Applied = $true; Expected = "*prompt for 'MyToggle' was cancelled, so the change was made but Atlas didn't record it." }
+        @{ Case = 'user work applied'; Applied = $true; Expected = "*prompt for 'MyToggle' was cancelled, so the change was made but Zeropti OS didn't record it." }
     ) {
         Mock Start-AtlasToggleAdminRelaunch -ModuleName Atlas.Toggles { throw [ComponentModel.Win32Exception]::new(1223) }
 

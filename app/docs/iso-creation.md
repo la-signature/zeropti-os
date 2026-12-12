@@ -35,7 +35,7 @@ access, the page offers only **Relaunch as administrator**.
 1. **Files.** Choose the Windows ISO (**Download Windows 11 from Microsoft**
    opens Microsoft's download page), the Atlas package and where to save the
    new ISO, then **Check files**. Atlas suggests a name beside the source ISO
-   that no file has yet (`Atlas-Windows.iso`, then `Atlas-Windows (2).iso` and
+   that no file has yet (`Zeropti-OS.iso`, then `Zeropti-OS (2).iso` and
    so on) until you choose one. After a successful check the files card reads
    Ready and **Continue** replaces Check files; choosing another file clears the
    check. Rechecking the same package keeps the saved choices.

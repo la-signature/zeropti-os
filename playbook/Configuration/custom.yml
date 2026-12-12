@@ -2,7 +2,7 @@
 title: Root Playbook File
 description: Captures AME install facts, then runs the Atlas installer
 actions:
-  - !writeStatus: { status: 'Preparing AtlasOS installation' }
+  - !writeStatus: { status: 'Preparing Zeropti OS installation' }
 
   # AME owns only mode and OOBE applicability. The generic upgrade selectors and
   # target-version reapply selectors intentionally retain the existing AME gates.
@@ -128,7 +128,7 @@ actions:
     weight: 1
     handleExitCodes: { "!0": halt }
 
-  - !writeStatus: { status: 'Installing AtlasOS' }
+  - !writeStatus: { status: 'Installing Zeropti OS' }
   - !run:
     exe: '%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe'
     args: '-NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File ".\AtlasModules\Scripts\Entry\Invoke-AtlasInstall.ps1" -Run'

@@ -7,7 +7,7 @@
     States        = @(
         @{
             Name          = 'Run'
-            Launcher      = '9. Troubleshooting\Check Atlas Health.cmd'
+            Launcher      = '9. Troubleshooting\Check Zeropti OS Health.cmd'
             Reboot        = 'None'
             MachineAction = 'Show-AtlasHealthReport'
         }

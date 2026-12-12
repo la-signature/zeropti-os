@@ -32,16 +32,16 @@ $coreManifest = Join-Path -Path $scriptsRoot -ChildPath 'Modules\Atlas.Core\Atla
 Import-Module -Name $coreManifest -Force -ErrorAction Stop
 
 $title = 'Set services to defaults'
-$completionText = 'Atlas service defaults were restored. A restart is required to apply every change.'
+$completionText = 'Zeropti OS service defaults were restored. A restart is required to apply every change.'
 
 if (-not $Silent) {
     Set-AtlasLogConsoleStyle -Style Interactive
     Write-AtlasTitle -Text $title -Explanation @(
-        'Restores the service configuration exposed in the Atlas folder. It can repair'
+        'Restores the service configuration exposed in the Zeropti OS folder. It can repair'
         'features broken by disabled services.'
     )
 
-    if (-not (Read-AtlasYesNo -Question 'Restore the Atlas service defaults now?')) {
+    if (-not (Read-AtlasYesNo -Question 'Restore the Zeropti OS service defaults now?')) {
         Write-AtlasNote -Text 'Nothing was changed.'
         Wait-AtlasExit
         return
@@ -58,8 +58,8 @@ if (-not $Silent) {
                 -Question 'Also apply a fixed service snapshot after the defaults?' `
                 -Option @(
                     'The Windows service snapshot'
-                    'The Atlas service snapshot'
-                    'No snapshot, only the Atlas defaults'
+                    'The Zeropti OS service snapshot'
+                    'No snapshot, only the Zeropti OS defaults'
                 ) `
                 -DefaultIndex 3
             $RestoreSource = @('WindowsBackup', 'AtlasBackup', 'ToggleDefaults')[$snapshotChoice - 1]
@@ -107,7 +107,7 @@ try {
     }
     else {
         if (-not $Silent) {
-            Write-AtlasStep -Text 'Restoring the Atlas service defaults...'
+            Write-AtlasStep -Text 'Restoring the Zeropti OS service defaults...'
         }
         Invoke-AtlasTrustedInstaller `
             -Operation ResetServices `

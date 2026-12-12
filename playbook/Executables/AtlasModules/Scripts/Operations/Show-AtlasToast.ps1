@@ -14,7 +14,7 @@ $appRegPath = "HKCU:\SOFTWARE\Classes\AppUserModelId\$appId"
 if (-not (Test-Path -LiteralPath $appRegPath)) {
     $null = New-Item -Path $appRegPath -Force
 }
-Set-ItemProperty -Path $appRegPath -Name 'DisplayName' -Value 'Atlas' -Type String -Force
+Set-ItemProperty -Path $appRegPath -Name 'DisplayName' -Value 'Zeropti OS' -Type String -Force
 
 $iconPath = Join-Path -Path ([Environment]::GetFolderPath('Windows')) -ChildPath 'AtlasModules\Other\atlas-folder.ico'
 $hasIcon = Test-Path -LiteralPath $iconPath -PathType Leaf

@@ -25,7 +25,7 @@ set "AtlasLauncherArgument=%~1"
 "%AtlasNativeFltmc%" > nul 2>&1 || (
     rem This window only waits for the elevated one, which prints the rest of the run.
     if not defined AtlasLauncherArgument (
-        echo AtlasOS - Install AtlasOS Toolbox
+        echo Zeropti OS - Install Zeropti Toolbox
         echo ---------------------------------
         echo.
         echo Asking for administrator permission...

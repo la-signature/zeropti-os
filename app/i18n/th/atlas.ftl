@@ -664,6 +664,8 @@ settings-about = เกี่ยวกับ
 settings-about-app = Zeropti Manager
 settings-about-licence = สัญญาอนุญาต
 settings-about-licence-value = GPL-3.0 ซอฟต์แวร์เสรีและโอเพนซอร์ส
+settings-about-based-on = พัฒนาจาก
+settings-about-based-on-value = AtlasOS (GPLv3)
 settings-view-source = ดูซอร์สโค้ดบน GitHub
 # Link that opens the third-party licence notices.
 settings-view-licences = ดูประกาศสัญญาอนุญาต

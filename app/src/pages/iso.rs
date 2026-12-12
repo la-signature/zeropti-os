@@ -37,7 +37,7 @@ use crate::ui::{
 const WINDOWS_DOWNLOAD: &str = "https://www.microsoft.com/software-download/windows11";
 
 /// The new ISO's name, unless the user chooses another.
-const OUTPUT_STEM: &str = "Atlas-Windows";
+const OUTPUT_STEM: &str = "Zeropti-OS";
 
 /// The steps of making an ISO, in order.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
@@ -197,8 +197,8 @@ fn page_order(manifest: &Manifest) -> Vec<usize> {
     playbook::follow_parents(&manifest.pages, (0..manifest.pages.len()).collect())
 }
 
-/// A new ISO in `folder` that overwrites nothing: Atlas-Windows.iso, then
-/// Atlas-Windows (2).iso and so on.
+/// A new ISO in `folder` that overwrites nothing: Zeropti-OS.iso, then
+/// Zeropti-OS (2).iso and so on.
 fn free_output(folder: &Path, exists: impl Fn(&Path) -> bool) -> PathBuf {
     let candidate = |number: u32| {
         folder.join(if number == 1 {
@@ -328,7 +328,7 @@ impl IsoPage {
         if state != "files-empty" {
             self.archive = Some(PathBuf::from(r"C:\Downloads\Atlas.apbx"));
         }
-        self.output = Some(PathBuf::from(r"C:\Users\Atlas\Downloads\Atlas-Windows.iso"));
+        self.output = Some(PathBuf::from(r"C:\Users\Atlas\Downloads\Zeropti-OS.iso"));
         let name = match state {
             "account-empty" => "",
             "account-invalid" => "Atlas/PC",
@@ -2025,11 +2025,11 @@ mod tests {
     #[test]
     fn the_suggested_iso_never_overwrites_a_file() {
         let folder = Path::new(r"C:\Downloads");
-        assert_eq!(free_output(folder, |_| false), folder.join("Atlas-Windows.iso"));
-        let taken = [folder.join("Atlas-Windows.iso"), folder.join("Atlas-Windows (2).iso")];
+        assert_eq!(free_output(folder, |_| false), folder.join("Zeropti-OS.iso"));
+        let taken = [folder.join("Zeropti-OS.iso"), folder.join("Zeropti-OS (2).iso")];
         assert_eq!(
             free_output(folder, |path| taken.iter().any(|t| t == path)),
-            folder.join("Atlas-Windows (3).iso")
+            folder.join("Zeropti-OS (3).iso")
         );
     }
 
@@ -2099,15 +2099,15 @@ mod tests {
             std::fs::create_dir_all(&first).unwrap();
             std::fs::create_dir_all(&second).unwrap();
             // An ISO made earlier keeps its name.
-            std::fs::write(first.join("Atlas-Windows.iso"), b"earlier").unwrap();
+            std::fs::write(first.join("Zeropti-OS.iso"), b"earlier").unwrap();
             let page = page(&mut cx, &temp);
             page.update(&mut cx, |page, _| {
                 page.source = Some(first.join("Windows.iso"));
                 page.suggest_output();
-                assert_eq!(page.output, Some(first.join("Atlas-Windows (2).iso")));
+                assert_eq!(page.output, Some(first.join("Zeropti-OS (2).iso")));
                 page.source = Some(second.join("Windows.iso"));
                 page.suggest_output();
-                assert_eq!(page.output, Some(second.join("Atlas-Windows.iso")));
+                assert_eq!(page.output, Some(second.join("Zeropti-OS.iso")));
                 // Chosen with Save as: it stays where the user put it.
                 let chosen = temp.path().join("Mine.iso");
                 page.output = Some(chosen.clone());

@@ -6,7 +6,7 @@
         @{
             Name       = 'Disable'
             StateValue = 0
-            Launcher   = '4. Interface Tweaks\Visual Effects (Animations)\Atlas Visual Effects (default).cmd'
+            Launcher   = '4. Interface Tweaks\Visual Effects (Animations)\Zeropti OS Visual Effects (default).cmd'
             Reboot     = 'SignOut'
             Registry   = @(
                 @{ Path = 'HKCU:\Control Panel\Desktop'; Name = 'FontSmoothing'; Type = 'String'; Data = '2' }

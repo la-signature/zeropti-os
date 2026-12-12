@@ -42,7 +42,7 @@ $desktopRoot = Join-Path -Path $RepoRoot -ChildPath 'playbook\Executables\AtlasD
 $toolboxRoot = Join-Path -Path $RepoRoot -ChildPath 'playbook\Executables\AtlasModules\Toolbox'
 # The only launchers no toggle describes; docs/architecture.md gives each one's reason.
 $handWrittenLaunchers = @(
-    'Install AtlasOS Toolbox.cmd'
+    'Install Zeropti Toolbox.cmd'
     '4. Interface Tweaks\Start Menu\Install Open-Shell.cmd'
     '9. Troubleshooting\Set services to defaults.cmd'
 ) | ForEach-Object { [IO.Path]::GetFullPath((Join-Path -Path $desktopRoot -ChildPath $_)).ToLowerInvariant() }

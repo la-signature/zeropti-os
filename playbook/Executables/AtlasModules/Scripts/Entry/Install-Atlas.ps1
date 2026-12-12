@@ -336,7 +336,7 @@ function Test-AtlasInstallRequirement {
         Name     = 'Windows build'
         Passed   = $buildPassed
         Blocking = $true
-        Detail   = "build $WindowsBuild; supported: $($SupportedBuilds -join ', ')$(if (-not $buildPassed -and $WindowsBuild -in @(26100, 26200)) { '. Atlas Manager can move Windows 11, version 24H2 or 25H2 to a supported version first' })"
+        Detail   = "build $WindowsBuild; supported: $($SupportedBuilds -join ', ')$(if (-not $buildPassed -and $WindowsBuild -in @(26100, 26200)) { '. Zeropti Manager can move Windows 11, version 24H2 or 25H2 to a supported version first' })"
     }
     $release = Get-AtlasWindowsReleaseStatus -Version ([version]("10.0.$WindowsBuild.$WindowsRevision")) -BuildLabEx $BuildLabEx
     $results += [pscustomobject]@{
@@ -523,27 +523,27 @@ function Test-AtlasWindowsUpdateInProgress {
 
     $open = Test-AtlasWindowsTransitionOpen
     $passed = $true
-    $detail = 'Atlas Manager is not updating Windows'
+    $detail = 'Zeropti Manager is not updating Windows'
     if ($null -ne $open -and -not $open.Readable) {
         $passed = $false
-        $detail = "Atlas Manager's record of the Windows Update settings it changed cannot be read: $($open.Error)"
+        $detail = "Zeropti Manager's record of the Windows Update settings it changed cannot be read: $($open.Error)"
     }
     elseif ($null -ne $open -and $open.Kind -eq 'transition' -and $WindowsBuild -ne $open.TargetBuild) {
         $passed = $false
-        $detail = "Atlas Manager is moving Windows to build $($open.TargetBuild); finish or stop that in Atlas Manager first"
+        $detail = "Zeropti Manager is moving Windows to build $($open.TargetBuild); finish or stop that in Zeropti Manager first"
     }
     # Whether Windows rebuilt itself decides the install mode, so the install
     # waits until Atlas Manager has checked.
     elseif ($null -ne $open -and $open.Kind -eq 'transition' -and $null -eq $open.Rebuild) {
         $passed = $false
-        $detail = 'Atlas Manager has not checked how Windows moved yet; continue updating in Atlas Manager first'
+        $detail = 'Zeropti Manager has not checked how Windows moved yet; continue updating in Zeropti Manager first'
     }
     elseif ($null -ne $open -and $open.Kind -eq 'transition' -and $open.Rebuild -eq 'components-lost') {
         $passed = $false
-        $detail = 'Atlas packages are gone after the Windows update without Windows reinstalling itself; send a report from Atlas Manager'
+        $detail = 'Atlas packages are gone after the Windows update without Windows reinstalling itself; send a report from Zeropti Manager'
     }
     elseif ($null -ne $open) {
-        $detail = 'the Windows Update settings Atlas Manager turned on are put back at the end of this install'
+        $detail = 'the Windows Update settings Zeropti Manager turned on are put back at the end of this install'
     }
     return [pscustomobject]@{ Name = 'No Windows update in progress'; Passed = $passed; Blocking = $true; Detail = $detail }
 }

@@ -399,7 +399,7 @@ function Start-AtlasInstallState {
                     $article = if ($installMode -cmatch '^[AEIOU]') { 'an' } else { 'a' }
                     $requested = if ($oobeValue) { ' during Windows setup' } else { '' }
                     throw ("An unfinished Atlas $($existing.mode) installation of $($existing.targetVersion)$began is waiting to finish, " +
-                        "so $article $installMode installation$requested can't start. Finish it first: in Atlas Manager, choose " +
+                        "so $article $installMode installation$requested can't start. Finish it first: in Zeropti Manager, choose " +
                         "Finish installing Atlas $($existing.targetVersion), or run Install-Atlas.ps1 again with the options it started with.")
                 }
 
@@ -1022,7 +1022,7 @@ function Resolve-AtlasInstallChoices {
         }
     }
     elseif ($Mode -ceq 'Rebase' -and $Requested -ceq 'ChooseAgain') {
-        throw ('Windows reinstalled itself while Atlas Manager moved it to a newer version, so this installation first ' +
+        throw ('Windows reinstalled itself while Zeropti Manager moved it to a newer version, so this installation first ' +
             'puts back the choices you had. Run it again without -ChooseAgain; once it has finished, you can reinstall ' +
             'Atlas and choose again.')
     }

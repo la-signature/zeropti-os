@@ -1696,7 +1696,7 @@
         {
           "name": "Disable",
           "stateValue": 0,
-          "launcher": "4. Interface Tweaks\\Visual Effects (Animations)\\Atlas Visual Effects (default).cmd",
+          "launcher": "4. Interface Tweaks\\Visual Effects (Animations)\\Zeropti OS Visual Effects (default).cmd",
           "reboot": "SignOut",
           "work": {
             "registry": 11,
@@ -3447,7 +3447,7 @@
         {
           "name": "Run",
           "stateValue": null,
-          "launcher": "9. Troubleshooting\\Check Atlas Health.cmd",
+          "launcher": "9. Troubleshooting\\Check Zeropti OS Health.cmd",
           "reboot": "None",
           "work": {
             "registry": 0,
@@ -3474,7 +3474,7 @@
         {
           "name": "Enable",
           "stateValue": 1,
-          "launcher": "9. Troubleshooting\\Network\\Reset Network to Atlas Default.cmd",
+          "launcher": "9. Troubleshooting\\Network\\Reset Network to Zeropti OS Default.cmd",
           "reboot": "Recommend",
           "toolboxLauncher": "Scripts\\Troubleshooting\\TroubleshootingNetwork\\AtlasDefault.cmd",
           "work": {

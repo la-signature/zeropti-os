@@ -697,6 +697,8 @@ settings-about = Informacje
 settings-about-app = Zeropti Manager
 settings-about-licence = Licencja
 settings-about-licence-value = GPL-3.0, wolne i otwarte oprogramowanie
+settings-about-based-on = Oparty na
+settings-about-based-on-value = AtlasOS (GPLv3)
 settings-view-source = Zobacz kod źródłowy w serwisie GitHub
 # Link that opens the third-party licence notices.
 settings-view-licences = Zobacz informacje o licencjach

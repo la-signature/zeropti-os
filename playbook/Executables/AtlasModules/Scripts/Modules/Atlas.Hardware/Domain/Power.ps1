@@ -259,8 +259,8 @@ function Invoke-AtlasPowerSavingState {
                 -ArgumentList @(
                     '/changename',
                     $script:AtlasPowerScheme,
-                    'Atlas Power Scheme',
-                    'Atlas AC power policy with documented Windows settings.'
+                    'Zeropti OS Power Scheme',
+                    'Zeropti OS AC power policy with documented Windows settings.'
                 ))
 
         foreach ($setting in @(
@@ -352,7 +352,7 @@ function Set-AtlasPowerSavingState {
 
         if (-not $Silent) {
             Write-AtlasStep -Text $(if ($Mode -ceq 'Atlas') {
-                    'Applying the Atlas AC power policy...'
+                    'Applying the Zeropti OS AC power policy...'
                 }
                 else {
                     'Restoring the previous power plan...'

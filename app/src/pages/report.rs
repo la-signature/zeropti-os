@@ -220,7 +220,7 @@ impl ReportPage {
             });
         let zip = crate::services::settings::app_data_dir()
             .join("Diagnostics")
-            .join("Atlas-diagnostics-preview.zip");
+            .join("Zeropti-OS-diagnostics-preview.zip");
         let filled = !matches!(state.as_str(), "invalid" | "collecting" | "ready" | "prepare-failed");
         // Recorded as seen, so filling them in doesn't count as an edit.
         let mut fill = |message: &str, contact: String, cx: &mut Context<Self>| {
@@ -949,7 +949,7 @@ mod tests {
             let page = cx.update(|cx| cx.new(|cx| ReportPage::new(model.clone(), cx)));
             let (sender, sent) = failing(vec![anyhow::anyhow!("connection reset")]);
             let message = "Setup stopped at the Defender step";
-            let zip = temp.path().join("Atlas-diagnostics.zip");
+            let zip = temp.path().join("Zeropti-OS-diagnostics.zip");
             model.update(&mut cx, |m, _| m.diagnostics_result = Some(Ok(zip.clone())));
             page.update(&mut cx, |page, cx| {
                 page.sender = sender;
@@ -982,7 +982,7 @@ mod tests {
             let page = cx.update(|cx| cx.new(|cx| ReportPage::new(model.clone(), cx)));
             page.update(&mut cx, |page, cx| {
                 let message = "Setup stopped at the Defender step";
-                let zip = temp.path().join("Atlas-diagnostics.zip");
+                let zip = temp.path().join("Zeropti-OS-diagnostics.zip");
                 let first = page.submission_key(message, "", Some(&zip));
                 assert!(first.is_some());
                 assert_eq!(page.submission_key(message, "", Some(&zip)), first);
@@ -1019,7 +1019,7 @@ mod tests {
             let closed = anyhow::Error::from(ureq::Error::StatusCode(404)).context(reports::ReportExpired);
             let (sender, sent) = failing(vec![closed, anyhow::anyhow!("connection reset")]);
             model.update(&mut cx, |m, _| {
-                m.diagnostics_result = Some(Ok(temp.path().join("Atlas-diagnostics.zip")))
+                m.diagnostics_result = Some(Ok(temp.path().join("Zeropti-OS-diagnostics.zip")))
             });
             page.update(&mut cx, |page, cx| {
                 page.sender = sender;
@@ -1064,7 +1064,7 @@ mod tests {
             let temp = TempDir::new("report-another");
             let model = new_model(&mut cx, Machine::new(all_off()).environment(temp.path()));
             let page = cx.update(|cx| cx.new(|cx| ReportPage::new(model.clone(), cx)));
-            let zip = temp.path().join("Atlas-diagnostics.zip");
+            let zip = temp.path().join("Zeropti-OS-diagnostics.zip");
             model.update(&mut cx, |m, _| m.diagnostics_result = Some(Ok(zip.clone())));
             page.update(&mut cx, |page, cx| {
                 page.category = Category::Suggestion;
@@ -1341,7 +1341,7 @@ mod tests {
                 assert_eq!(page.submit(cx), None, "a second Send changes nothing");
             });
             assert!(sent.lock().unwrap().is_empty(), "nothing goes before the ZIP is ready");
-            let zip = temp.path().join("Atlas-diagnostics.zip");
+            let zip = temp.path().join("Zeropti-OS-diagnostics.zip");
             model.update(&mut cx, |m, cx| {
                 m.diagnostics_busy = false;
                 m.diagnostics_result = Some(Ok(zip.clone()));

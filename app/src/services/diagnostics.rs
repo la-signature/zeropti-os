@@ -525,7 +525,7 @@ pub fn export(root: &Path, package: Option<Value>) -> Result<PathBuf> {
         local: local.as_deref(),
         windows: windows.as_deref(),
     };
-    let result = archive.write_to(&exports.join(format!("Atlas-diagnostics-{id}.zip")), package, collector);
+    let result = archive.write_to(&exports.join(format!("Zeropti-OS-diagnostics-{id}.zip")), package, collector);
     let _ = fs::remove_dir_all(&working);
     result.context("export Atlas diagnostics")
 }

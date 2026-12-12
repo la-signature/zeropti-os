@@ -67,7 +67,7 @@ because Windows lacks support.
 
 Network adapter power properties belong to a separate setting. The
 `atlas-network-settings` install step and
-`9. Troubleshooting\Network\Reset Network to Atlas Default.cmd` set
+`9. Troubleshooting\Network\Reset Network to Zeropti OS Default.cmd` set
 `AutoDisableGigabit`, `ApCompatMode`, `SipsEnabled`, `ReduceSpeedOnPowerDown` and
 `DMACoalescing` (plain or `*`-prefixed) to `0` on PCI network adapters that expose
 them.

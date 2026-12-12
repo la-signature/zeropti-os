@@ -175,7 +175,7 @@ Recorded states can be verified: `Test-AtlasToggleState` reads one state's `Regi
 `Services` and `ScheduledTasks` declarations back for a scope, and `Test-AtlasToggleDrift`
 does that for every recorded state, flagging records whose definition or value no longer
 exists. Companion functions are not verified. The health check launcher
-(`9. Troubleshooting\Check Atlas Health.cmd`) and the Defaults phase after an upgrade
+(`9. Troubleshooting\Check Zeropti OS Health.cmd`) and the Defaults phase after an upgrade
 replay both use it.
 
 `catalog.json` beside this file is generated from the definitions by

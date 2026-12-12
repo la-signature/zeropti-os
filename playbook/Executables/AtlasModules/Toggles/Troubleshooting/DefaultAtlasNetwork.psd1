@@ -8,7 +8,7 @@
         @{
             Name            = 'Enable'
             StateValue      = 1
-            Launcher        = '9. Troubleshooting\Network\Reset Network to Atlas Default.cmd'
+            Launcher        = '9. Troubleshooting\Network\Reset Network to Zeropti OS Default.cmd'
             ToolboxLauncher = 'Scripts\Troubleshooting\TroubleshootingNetwork\AtlasDefault.cmd'
             Reboot          = 'Recommend'
             MachineAction   = 'Set-AtlasNetworkDefaultState'

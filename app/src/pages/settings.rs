@@ -357,6 +357,12 @@ impl Render for SettingsPage {
                     t!("settings-about-licence"),
                     detail_text("licence", t!("settings-about-licence-value")),
                 ))
+                .child(detail_row(
+                    cx,
+                    "based-on",
+                    t!("settings-about-based-on"),
+                    detail_text("based-on", t!("settings-about-based-on-value")),
+                ))
                 .child(
                     div()
                         .flex()

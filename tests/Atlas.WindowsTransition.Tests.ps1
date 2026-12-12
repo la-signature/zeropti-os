@@ -1685,7 +1685,7 @@ Describe 'Install and toggle guards while Windows Update is turned on' {
         Reset-Machine
         [void](Save-AtlasWindowsTransitionSnapshot -Kind transition -Source ([pscustomobject]@{ build = 26100 }) `
                 -Target ([pscustomobject]@{ release = '26H2'; build = 26300; kb = '5121794' }) -UserSid 'S')
-        { Assert-AtlasWindowsTransitionAllowsAme -WindowsBuild 26100 } | Should -Throw '*Finish the move in Atlas Manager*'
+        { Assert-AtlasWindowsTransitionAllowsAme -WindowsBuild 26100 } | Should -Throw '*Finish the move in Zeropti Manager*'
         { Assert-AtlasWindowsTransitionAllowsAme -WindowsBuild 26300 } | Should -Throw '*Finish the move*' -Because 'how Windows moved is not known yet'
         $journal = Read-AtlasWindowsTransition
         $journal | Add-Member -NotePropertyName rebuild -NotePropertyValue ([pscustomobject]@{ rebuilt = $true; signals = @('windows-old'); checkedAt = '2026-10-02T00:00:00Z' }) -Force
@@ -1711,8 +1711,8 @@ Describe 'Install and toggle guards while Windows Update is turned on' {
     It 'refuses the Windows Update and pause toggles by hand while the record is open, and only those' {
         { Assert-AtlasToggleAllowedDuringTransition -Name ToggleWindowsUpdates } | Should -Not -Throw
         [void](Save-AtlasWindowsTransitionSnapshot -Kind access -Source ([pscustomobject]@{ build = 26200 }) -Target $null -UserSid 'S')
-        { Assert-AtlasToggleAllowedDuringTransition -Name ToggleWindowsUpdates } | Should -Throw '*Atlas Manager is updating Windows*'
-        { Assert-AtlasToggleAllowedDuringTransition -Name PauseUpdates } | Should -Throw '*Atlas Manager is updating Windows*'
+        { Assert-AtlasToggleAllowedDuringTransition -Name ToggleWindowsUpdates } | Should -Throw '*Zeropti Manager is updating Windows*'
+        { Assert-AtlasToggleAllowedDuringTransition -Name PauseUpdates } | Should -Throw '*Zeropti Manager is updating Windows*'
         { Assert-AtlasToggleAllowedDuringTransition -Name AutomaticUpdates } | Should -Not -Throw
     }
 }

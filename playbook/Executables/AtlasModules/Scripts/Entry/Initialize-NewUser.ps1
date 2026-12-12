@@ -261,7 +261,7 @@ if ($FinalizeSearch) {
         try {
             # Stays on screen until dismissed: the user may have left the PC to install.
             & (Join-Path $windir 'AtlasModules\Scripts\Operations\Show-AtlasToast.ps1') `
-                -Title Atlas -Message 'Atlas is installed and your PC is ready to use.' -Persistent
+                -Title 'Zeropti OS' -Message 'Zeropti OS is installed and your PC is ready to use.' -Persistent
         }
         catch {
             Write-Warning "Failed to show the completion toast: $($_.Exception.Message)"
@@ -472,7 +472,7 @@ if ($setupMarker -lt 1) {
 
         Invoke-AtlasDesktopCommand '3. General Configuration\File Sharing\Network Navigation Pane\Disable Network Navigation Pane (default).cmd'
         Invoke-AtlasDesktopCommand '4. Interface Tweaks\File Explorer Customization\Automatic Folder Discovery\Disable Automatic Folder Discovery (default).cmd'
-        Invoke-AtlasDesktopCommand '4. Interface Tweaks\Visual Effects (Animations)\Atlas Visual Effects (default).cmd'
+        Invoke-AtlasDesktopCommand '4. Interface Tweaks\Visual Effects (Animations)\Zeropti OS Visual Effects (default).cmd'
     }
     finally {
         Remove-Item Env:\ATLAS_USER_CONTEXT -ErrorAction SilentlyContinue

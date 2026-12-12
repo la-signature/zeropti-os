@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
 $version = 'AtlasVersionUndefined'
-$bootDescription = "AtlasOS 11 $version"
+$bootDescription = "Zeropti OS 11 $version"
 $bcdEditPath = [IO.Path]::Combine([Environment]::SystemDirectory, 'bcdedit.exe')
 
 if (-not [IO.File]::Exists($bcdEditPath)) {

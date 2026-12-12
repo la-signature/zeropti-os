@@ -184,7 +184,7 @@ impl UsbPage {
 
     /// Shows the panel in the preview `state` the ISO page was given, with a made-up drive.
     fn load_preview(&mut self, state: &str) {
-        self.source = Some(PathBuf::from(r"C:\Users\Atlas\Downloads\Atlas-Windows.iso"));
+        self.source = Some(PathBuf::from(r"C:\Users\Atlas\Downloads\Zeropti-OS.iso"));
         if state != "usb-empty" {
             self.drives = vec![usb::preview_drive()];
         }
