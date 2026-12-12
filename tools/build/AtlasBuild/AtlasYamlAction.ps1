@@ -192,8 +192,8 @@ function Assert-AtlasConfigurationRunnerBoundary {
     if ($actions.Count -ne 32) { throw "Configuration must contain 32 actions; found $($actions.Count)." }
     $statuses = @($actions | Where-Object Type -eq writeStatus)
     if ($statuses.Count -ne 2 -or
-        [string]$statuses[0].Properties.status -cne 'Preparing AtlasOS installation' -or
-        [string]$statuses[1].Properties.status -cne 'Installing AtlasOS' -or
+        [string]$statuses[0].Properties.status -cne 'Preparing Zeropti OS installation' -or
+        [string]$statuses[1].Properties.status -cne 'Installing Zeropti OS' -or
         @($statuses | Where-Object { $_.Properties.Count -ne 1 }).Count) {
         throw 'Configuration must contain only the two reviewed coarse status actions.'
     }
