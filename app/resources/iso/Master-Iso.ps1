@@ -48,7 +48,7 @@ try {
     $image.FileSystemsToCreate = 4 # UDF only
     $image.UDFRevision = 0x102
     $image.FreeMediaBlocks = 2147483647 # no size limit
-    $image.VolumeName = 'ATLAS'
+    $image.VolumeName = 'ZEROPTI'
     # Platform 0 = BIOS, 0xEF = UEFI.
     $specs = @(
         if ($Architecture -eq 'x64') { @{ Platform = 0; File = 'boot\etfsboot.com' } }

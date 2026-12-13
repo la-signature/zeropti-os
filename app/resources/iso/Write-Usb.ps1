@@ -162,7 +162,7 @@ function Format-AtlasUsb {
     $partition = New-Partition -InputObject $disk -Size $Capacity -AssignDriveLetter -IsActive
     Assert-AtlasUsbContinue
     $null = Assert-AtlasUsbIdentity $ExpectedDrive
-    return ($partition | Format-Volume -FileSystem FAT32 -NewFileSystemLabel 'ATLAS' -Confirm:$false -Force)
+    return ($partition | Format-Volume -FileSystem FAT32 -NewFileSystemLabel 'ZEROPTI' -Confirm:$false -Force)
 }
 
 function Get-AtlasUsbParentPath {
