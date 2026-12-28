@@ -43,7 +43,7 @@ function Test-AtlasUsbDisk {
     param($Disk)
     return ($null -ne $Disk -and [string]$Disk.BusType -eq 'USB' -and
         -not $Disk.IsBoot -and -not $Disk.IsSystem -and -not $Disk.IsReadOnly -and
-        -not $Disk.IsOffline -and $Disk.Size -ge 8GB -and $Disk.Size -le 2TB -and
+        -not $Disk.IsOffline -and $Disk.Size -ge 14GB -and $Disk.Size -le 2TB -and
         -not [string]::IsNullOrWhiteSpace([string]$Disk.UniqueId) -and
         -not [string]::IsNullOrWhiteSpace([string]$Disk.Path))
 }

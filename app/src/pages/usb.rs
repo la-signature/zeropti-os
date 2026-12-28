@@ -608,7 +608,7 @@ impl Render for UsbPage {
             if items.is_empty() && !self.list_pending {
                 let empty = t!(
                     "usb-empty",
-                    min = gigabytes(usb::MIN_BYTES),
+                    min = gigabytes(usb::MIN_LABEL_BYTES),
                     max = fmt::decimal(usb::MAX_BYTES as f64 / 1e12, 1)
                 );
                 // The group's name carries the text, so it is read once.

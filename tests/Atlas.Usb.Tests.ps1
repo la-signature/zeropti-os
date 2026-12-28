@@ -296,6 +296,11 @@ Describe 'USB destination safety' {
         $script:Disk.UniqueId = 'USB-A'
         $script:Disk.Size = 4GB
         Test-AtlasUsbDisk $script:Disk | Should -BeFalse
+        $script:Disk.Size = 8GB
+        Test-AtlasUsbDisk $script:Disk | Should -BeFalse
+        # A drive sold as 16 GB reports a little less than 16 GB.
+        $script:Disk.Size = 15500000000
+        Test-AtlasUsbDisk $script:Disk | Should -BeTrue
         $script:Disk.Size = 3TB
         Test-AtlasUsbDisk $script:Disk | Should -BeFalse
     }

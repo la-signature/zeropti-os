@@ -14,7 +14,7 @@ testers.
 | Editions | At least one besides Home and the known LTSC editions. |
 | Atlas package | 0.6.0 or newer. Saving choices in the ISO also needs `Executables\AtlasModules\Scripts\Install\iso-setup.json`. |
 | Output | A new file on a local NTFS or ReFS volume with about 5 × the source ISO + 2 × the unpacked package + 4 GB free. |
-| USB drive | A USB disk from 8 GB to 2 TB. It is erased. |
+| USB drive | A USB disk sold as 16 GB or more (the check accepts 14 GiB, because drives report less than their label), up to 2 TB. It is erased. |
 
 Supported builds come from `playbook.conf`, read by the PC checks, the ISO
 edition filter and the USB writer. Upgrades from 0.4.1 and 0.5.0

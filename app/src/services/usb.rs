@@ -12,7 +12,10 @@ use serde::{Deserialize, Serialize};
 use super::powershell;
 
 // The drive sizes the worker accepts (Test-AtlasUsbDisk in Write-Usb.ps1).
-pub const MIN_BYTES: u64 = 8 << 30;
+pub const MIN_BYTES: u64 = 14 << 30;
+/// The size shown to users. Drives sold as 16 GB report a little less, so the
+/// worker's limit is lower. A Windows 11 ISO no longer fits an 8 GB drive.
+pub const MIN_LABEL_BYTES: u64 = 16_000_000_000;
 pub const MAX_BYTES: u64 = 2 << 40;
 
 #[derive(Clone, Debug, Deserialize, Serialize, PartialEq, Eq)]
