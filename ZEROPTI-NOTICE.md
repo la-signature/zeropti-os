@@ -46,3 +46,11 @@ et la logique d'installation est inchangée.
   d'AtlasOS Toolbox, GPLv3) au lieu d'Atlas Toolbox : `Toolbox-Package.ps1` télécharge `AtlasToolbox-Setup.exe`
   depuis ce dépôt (identifiants du dépôt et du propriétaire épinglés), et les textes disent « Zeropti Toolbox ».
 - Version 0.6.1 (mise à jour possible depuis 0.6.0).
+
+## Noms visibles et clé USB (décembre 2026, version 0.6.2)
+
+- Textes visibles encore au nom d'Atlas → Zeropti OS / Zeropti Manager ; les noms internes restent conservés.
+- ISO créée : `Zeropti-OS.iso`. Nom de volume de l'ISO et de la clé USB : « ZEROPTI ».
+- Clé d'installation : 16 Go minimum (une clé vendue « 8 Go » ne peut pas contenir l'image actuelle).
+- Badge « Bêta » retiré et message de fin de création de l'ISO réécrit.
+- Aucune optimisation d'AtlasOS modifiée. Version 0.6.2 (mise à jour possible depuis 0.4.1, 0.5.0, 0.6.0 et 0.6.1).
